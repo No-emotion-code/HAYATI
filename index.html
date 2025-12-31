@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My One and Only ❤️</title>
+
+<style>
+* { box-sizing: border-box; }
+body { margin:0; font-family:'Georgia', serif; background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e); color:#fff; overflow-x:hidden; }
+
+/* PASSWORD SCREEN */
+#lockScreen {
+  position: fixed; inset:0;
+  background: linear-gradient(to bottom, #000, #1a1a2e);
+  display:flex; align-items:center; justify-content:center; text-align:center; z-index:10000;
+}
+.lock-box { max-width:400px; padding:30px; background:rgba(255,255,255,0.05); border-radius:20px; box-shadow:0 0 30px rgba(255,182,193,0.3);}
+.lock-box h1 { color:#ffd6e8; }
+.lock-box input { width:100%; padding:12px; margin-top:15px; border-radius:10px; border:none; font-size:1rem; text-align:center; }
+.lock-box button { margin-top:15px; padding:12px 20px; border:none; border-radius:20px; background:#ffd6e8; font-size:1rem; cursor:pointer; }
+.error { color:#ff9aa2; margin-top:10px; }
+
+/* INTRO SCREEN */
+#introScreen { position: fixed; inset:0; background: radial-gradient(circle,#0b0b1a,#000); display:flex; align-items:center; justify-content:center; z-index:10001; }
+.intro-content { text-align:center; animation: fadeIn 2s ease; }
+.intro-line { font-size:1.4rem; margin-bottom:25px; color:#ffd6e8; }
+.intro-content button { padding:12px 25px; border-radius:25px; border:none; font-size:1rem; cursor:pointer; background:#ffd6e8; }
+
+/* SECTIONS */
+section { padding:70px 20px; max-width:900px; margin:auto; animation:fadeIn 1.8s ease; }
+.hero { height:100vh; background:url("photo1.jpg") center/cover no-repeat; box-shadow: inset 0 0 0 1000px rgba(0,0,0,0.65); display:flex; flex-direction:column; justify-content:center; text-align:center; }
+h1,h2 { color:#ffd6e8; text-shadow:0 0 15px rgba(255,214,232,0.6); }
+h1 { font-size:3rem; }
+p { font-size:1.1rem; line-height:1.9; }
+.heart { font-size:2rem; animation:pulse 1.5s infinite; }
+.gallery img { width:100%; max-width:280px; margin:10px; border-radius:20px; box-shadow:0 10px 20px rgba(255,182,193,0.4); }
+.promise { background:rgba(255,255,255,0.08); border-radius:20px; padding:30px; }
+
+/* TYPEWRITER */
+.typewriter { border-right: 2px solid rgba(255,214,232,0.8); white-space: nowrap; overflow: hidden; animation: blink 1s infinite; }
+@keyframes blink { 0% {border-color:transparent;} 50% {border-color:rgba(255,214,232,0.8);} 100% {border-color:transparent;} }
+
+/* REVEAL + POP + BLUR */
+.reveal { opacity:0; transform:translateY(30px); transition: all 1.4s ease; }
+.reveal.show { opacity:1; transform:translateY(0); }
+.pop { opacity:0; transform:scale(0.7); transition: all 1s ease; }
+.pop.show { opacity:1; transform:scale(1); }
+.blur { filter: blur(8px); transition: all 1.8s ease; }
+.blur.show { filter: blur(0); }
+
+/* HEART FLOAT */
+.heart-float { position:fixed; bottom:-20px; font-size:18px; animation: floatUp 6s linear; opacity:0.6; pointer-events:none; }
+@keyframes floatUp { from {transform:translateY(0); opacity:0.6;} to {transform:translateY(-100vh); opacity:0;} }
+
+/* FINAL FADE */
+#fadeOut { position:fixed; inset:0; background:black; opacity:0; pointer-events:none; transition:opacity 3s ease; z-index:9998; }
+
+@keyframes pulse { 0%{transform:scale(1);} 50%{transform:scale(1.2);} 100%{transform:scale(1);} }
+@keyframes fadeIn { from{opacity:0; transform:translateY(40px);} to{opacity:1; transform:translateY(0);} }
+</style>
+</head>
+
+<body>
+
+<!-- PASSWORD -->
+<div id="lockScreen">
+  <div class="lock-box">
+    <h1>For My Queen ❤️</h1>
+    <p>Enter the words that belong only to us</p>
+    <input type="text" id="password" placeholder="••••••••••••••••">
+    <button onclick="unlock()">Enter</button>
+    <div class="error" id="error"></div>
+  </div>
+</div>
+
+<!-- INTRO SCREEN -->
+<div id="introScreen">
+  <div class="intro-content">
+    <p class="intro-line">For the one who changed my year…</p>
+    <button onclick="startExperience()">Tap to Continue</button>
+  </div>
+</div>
+
+<!-- MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- HERO -->
+<section class="hero">
+  <h1 class="typewriter" data-text="Happy New Year, My Queen ❤️"></h1>
+  <p class="reveal">Our First New Year Together ✨</p>
+  <div class="heart">💖</div>
+</section>
+
+<!-- LOVE LETTER -->
+<section>
+  <h2 class="reveal">To My Hayati 🌹</h2>
+  <p class="reveal">As the year ends, I find myself emotional in a quiet way. Meeting you didn’t just change my year  it changed me.</p>
+  <p class="reveal">
+
+Tumi... Mama... My Queen...  
+Loving you feels calm, intentional, and real.  
+You became my peace without trying.  
+You reminded me that love doesn’t have to be loud to be deep.  
+That the softest moments often leave the loudest echoes in the heart.
+
+With every conversation, I found clarity.  
+With every smile, I found hope.  
+You saw me in ways I didn’t even see myself and that changed everything.  
+You loved me without pressure, without performance just presence.
+
+You’ve been my calm in chaos, my gentle in a world that often feels harsh.  
+I don’t know what tomorrow holds, but tonight  and every night 
+I’m grateful that somehow, in this big world, I found you.  
+
+Forever thankful, 
+
+I LOVE YOU BABY 
+Me.
+
+</p>
+</section>
+
+<!-- 11:59 MOMENT -->
+<section>
+  <h2 class="reveal">11:59 — A Quiet Truth 🌙</h2>
+  <p class="typewriter" data-text="At the very last minute of the year, I was already sure about you."></p>
+</section>
+
+<!-- WHISPER MOMENT -->
+<section>
+  <p class="reveal" style="font-style: italic; opacity:0.85;">I don’t love you loudly… I love you deeply.</p>
+</section>
+
+<section>
+    <p class="typewriter" data-text="This moment… is just for you, Hayati ❤️"></p>
+  <h2 class="reveal">A Special Memory 🎥</h2>
+  <video class="pop" controls autoplay muted loop style="width:100%; max-width:800px;height: 500px; border-radius:20px; box-shadow:0 10px 20px rgba(255,182,193,0.4);">
+    <source src="video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</section>
+
+<!-- GALLERY -->
+<section>
+  <h2 class="reveal">Us 💫</h2>
+  <div class="gallery">
+    <img src="black.png" class="pop blur">
+    <img src="tog.png" class="pop blur">
+    <img src="hand.png" class="pop blur">
+  </div>
+</section>
+
+<!-- PROMISE -->
+<section>
+  <h2 class="reveal">My Promise 🤍</h2>
+  <div class="promise">
+    <p class="reveal">I promise effort, honesty, patience, and love. I promise to grow with you not away from you.</p>
+  </div>
+</section>
+
+
+
+<!-- FINAL MESSAGE -->
+<section class="hidden" id="finalMessage">
+  <h2 class="reveal">From 11:59 to Forever 💍</h2>
+  <p class="reveal">This is just the beginning, Hayati. I choose you  today, and every version of tomorrow.</p>
+</section>
+
+<!-- FADE OUT -->
+<div id="fadeOut"></div>
+
+<footer>
+  .                                             Made with love by Winfred ❤️                                       .
+</footer>
+
+<script>
+/* PASSWORD UNLOCK */
+function unlock() {
+  const pass = document.getElementById("password").value.trim().toLowerCase();
+  if(pass==="you’re my one and only" || pass==="you're my one and only"){
+    document.getElementById("lockScreen").style.display="none";
+    document.getElementById("bgMusic").volume=0;
+    document.getElementById("bgMusic").play();
+    fadeMusicIn();
+  } else {
+    document.getElementById("error").innerText="That’s not our words 🤍";
+  }
+}
+
+/* INTRO TAP TO CONTINUE */
+function startExperience(){
+  document.getElementById("introScreen").style.opacity="0";
+  setTimeout(()=>{document.getElementById("introScreen").remove(); fadeMusicIn();},1200);
+}
+
+/* MUSIC FADE IN */
+function fadeMusicIn(){
+  const music=document.getElementById("bgMusic");
+  let vol=0;
+  const fade=setInterval(()=>{
+    if(vol<0.5){vol+=0.02; music.volume=vol;}
+    else clearInterval(fade);
+  },200);
+}
+
+/* TYPEWRITER */
+function typeEffect(element,speed=60){
+  const text=element.getAttribute("data-text");
+  let i=0;
+  element.textContent="";
+  const timer=setInterval(()=>{
+    if(i<text.length){ element.textContent+=text.charAt(i); i++; }
+    else{ clearInterval(timer); element.classList.remove("typewriter"); }
+  }, speed);
+}
+
+window.addEventListener("load",()=>{
+  document.querySelectorAll(".typewriter").forEach((el,index)=>{
+    setTimeout(()=>typeEffect(el), index*1500);
+  });
+});
+
+/* SCROLL REVEAL + POP + BLUR */
+function revealOnScroll(){
+  document.querySelectorAll(".reveal, .pop, .blur").forEach(el=>{
+    const pos=el.getBoundingClientRect().top;
+    if(pos<window.innerHeight-80){ el.classList.add("show"); }
+  });
+  // Fade out at end
+  const end=document.getElementById("finalMessage");
+  if(end.classList.contains("show")) setTimeout(()=>{document.getElementById("fadeOut").style.opacity="0.15";},4000);
+}
+window.addEventListener("scroll", revealOnScroll);
+window.addEventListener("load", revealOnScroll);
+
+/* FLOATING HEARTS */
+function createHeart(){
+  const heart=document.createElement("div");
+  heart.classList.add("heart-float");
+  heart.innerText="💖";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.fontSize=Math.random()*10+15+"px";
+  document.body.appendChild(heart);
+  setTimeout(()=>{heart.remove();},6000);
+}
+setInterval(createHeart,1200);
+</script>
+
+</body>
+</html>
